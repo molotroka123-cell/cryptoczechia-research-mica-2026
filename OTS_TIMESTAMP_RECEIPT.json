@@ -1,0 +1,79 @@
+{
+  "study_id": "CC-RES-2026-01",
+  "version": "2.0",
+  "timestamp_utc": "2026-12-11T12:51:40.367747+00:00",
+  "manifest_sha256": "1574e87832d3df02744bf52b9fe0fa9b141873ad98ad84a1f134497ece7838c2",
+  "primary_en_pdf_sha256": "2cb30893de6a8365ef86dea7a1982f8a7c0e9ec28b689f3dee656aa35fb3a836",
+  "file_hashes": {
+    "CC-RES-2026-01_v2.0_EN.pdf": "2cb30893de6a8365ef86dea7a1982f8a7c0e9ec28b689f3dee656aa35fb3a836",
+    "CC-RES-2026-01_v2.0_CS.pdf": "fa86401943424e7a311c01cd37e2c57d29e646ce9a4b17d84ee57631171f456e",
+    "CC-RES-2026-01_v2.0_RU.pdf": "ada4bdc21a8c88d9c67723110dcb67100fdbc040cfea1a430cbe1dad75e0d3ae",
+    "CC-RES-2026-01_v2.0_EN.docx": "76a520e423d5266865d22582b9505aa55b2a42ff81a4829872059b9593c61b3a",
+    "CC-RES-2026-01_v2.0_Calculations.xlsx": "9a96d5d559984aef643a9e0e84d192618503526d3f81b77f7ac0dff2d510853c",
+    "cc-res-2026-01-tco-dataset.csv": "648720ecf18adcf199bceec1eeacec2c5a7eb16b217c9925881b772ae1f58b99"
+  },
+  "opentimestamps": {
+    "manifest": [
+      {
+        "calendar": "https://a.pool.opentimestamps.org/digest",
+        "status": 200,
+        "bytes": 172,
+        "ok": true
+      },
+      {
+        "calendar": "https://b.pool.opentimestamps.org/digest",
+        "status": 200,
+        "bytes": 205,
+        "ok": true
+      },
+      {
+        "calendar": "https://alice.btc.calendar.opentimestamps.org/digest",
+        "status": 200,
+        "bytes": 242,
+        "ok": true
+      }
+    ],
+    "primary_en_pdf": [
+      {
+        "calendar": "https://a.pool.opentimestamps.org/digest",
+        "status": 200,
+        "bytes": 172,
+        "ok": true
+      },
+      {
+        "calendar": "https://b.pool.opentimestamps.org/digest",
+        "status": 200,
+        "bytes": 170,
+        "ok": true
+      },
+      {
+        "calendar": "https://alice.btc.calendar.opentimestamps.org/digest",
+        "status": 200,
+        "bytes": 207,
+        "ok": true
+      }
+    ]
+  },
+  "wayback": [
+    {
+      "url": "https://cryptoczechia.com/articles/cryptoczechia-research-01-empirical-analysis-czech-crypto-market-mica-2026/",
+      "status": 302,
+      "snapshot": "https://web.archive.org/web/20261211073410/https://cryptoczechia.com/articles/cryptoczechia-research-01-empirical-analysis-czech-crypto-market-mica-2026/"
+    },
+    {
+      "url": "https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-01-efektivita-ceskeho-kryptotrhu-po-mica-2026/",
+      "status": 302,
+      "snapshot": "https://web.archive.org/web/20261211043143/https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-01-efektivita-ceskeho-kryptotrhu-po-mica-2026/"
+    },
+    {
+      "url": "https://cryptoczechia.com/ru/stati/issledovanie-cryptoczechia-01-effektivnost-kriptorynka-chehii-posle-mica-2026/",
+      "status": 302,
+      "snapshot": "https://web.archive.org/web/20261211043218/https://cryptoczechia.com/ru/stati/issledovanie-cryptoczechia-01-effektivnost-kriptorynka-chehii-posle-mica-2026/"
+    },
+    {
+      "url": "https://molotroka123-cell.github.io/cryptoczechia-research-mica-2026/",
+      "status": 302,
+      "snapshot": "https://web.archive.org/web/20261211124528/https://molotroka123-cell.github.io/cryptoczechia-research-mica-2026/"
+    }
+  ]
+}

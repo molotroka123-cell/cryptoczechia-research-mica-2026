@@ -1,0 +1,51 @@
+{
+  "title": "Efficiency of the Czech Cryptocurrency Market After MiCA: Supply Structure, Transaction Costs, and Tax Transparency (CC-RES-2026-01, Version 2.0)",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "publication_date": "2026-12-11",
+  "version": "2.0",
+  "language": "eng",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Bunkovskyi, K.",
+      "affiliation": "CryptoCzechia Research Lab, TRENDEDGE s.r.o., Prague, Czech Republic"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "CryptoCzechia Research Lab",
+      "type": "ResearchGroup",
+      "affiliation": "TRENDEDGE s.r.o., Prague, Czech Republic"
+    }
+  ],
+  "imprint_publisher": "TRENDEDGE s.r.o. / CryptoCzechia Research Lab",
+  "imprint_place": "Prague, Czech Republic",
+  "description": "<p>Independent editorial empirical working paper (NOT externally peer-reviewed) by CryptoCzechia Research Lab (TRENDEDGE s.r.o.), Publication ID: CC-RES-2026-01, Version 2.0. Provides a reproducible 5-year pre-tax Total Cost of Ownership (TCO) benchmark across 4 retail channels and 9 named venues (13 fee-tier configurations) in the Czech Republic as of 10 December 2026 for CZK 100,000 and CZK 500,000 portfolios, paired with a post-MiCA CASP supply audit (251 CNB applications/notifications; 11 direct Czech licences by 1 July 2026; 12 direct Czech CASPs + 190 EU-passported = 202 active CASPs as of 3 December 2026 via CASP Tracker https://casptracker.eu, CC BY 4.0) and a statutory review of 2026 Czech crypto taxation (Act No. 586/1992 Coll.) and DAC8 (Directive (EU) 2023/2226 / Act No. 164/2013 Coll.). Includes English, Czech, and Russian PDFs, editable EN DOCX, live-formula Excel workbook, and CSV dataset.</p>",
+  "keywords": [
+    "MiCA",
+    "Czech Republic",
+    "Cryptocurrency Market",
+    "Total Cost of Ownership",
+    "Bitcoin ETP",
+    "CASP",
+    "CNB",
+    "ESMA",
+    "DAC8",
+    "Financial Regulation"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://cryptoczechia.com/articles/cryptoczechia-research-01-empirical-analysis-czech-crypto-market-mica-2026/",
+      "relation": "isIdenticalTo",
+      "resource_type": "publication-workingpaper"
+    },
+    {
+      "identifier": "https://casptracker.eu",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    }
+  ],
+  "notes": "Publication ID: CC-RES-2026-01 (Version 2.0). Independent editorial working paper; not externally peer-reviewed. Author ORCID to be added upon explicit author confirmation prior to Zenodo publication. Files to upload: CC-RES-2026-01_v2.0_EN.pdf (primary), CC-RES-2026-01_v2.0_CS.pdf, CC-RES-2026-01_v2.0_RU.pdf, CC-RES-2026-01_v2.0_EN.docx, CC-RES-2026-01_v2.0_Calculations.xlsx, cc-res-2026-01-tco-dataset.csv, METHODOLOGY.md, PRIMARY_SOURCES.md, citation.bib."
+}

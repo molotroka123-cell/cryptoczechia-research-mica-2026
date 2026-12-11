@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "Efficiency of the Czech Cryptocurrency Market After MiCA: Supply Structure, Transaction Costs, and Tax Transparency (CC-RES-2026-01, Version 2.0)"
+message: "If you cite this empirical working paper, dataset, or TCO benchmark, please use the metadata below."
+type: report
+version: "2.0"
+date-released: "2026-12-11"
+license: CC-BY-4.0
+url: "https://cryptoczechia.com/articles/cryptoczechia-research-01-empirical-analysis-czech-crypto-market-mica-2026/"
+repository-code: "https://github.com/molotroka123-cell/cryptoczechia-research-mica-2026"
+authors:
+  - family-names: "Bunkovskyi"
+    given-names: "Kostiantyn"
+    affiliation: "CryptoCzechia Research Lab, TRENDEDGE s.r.o., Prague, Czech Republic"
+keywords:
+  - MiCA
+  - Czech Republic
+  - Cryptocurrency Market
+  - Total Cost of Ownership
+  - Bitcoin ETP
+  - CASP
+  - CNB
+  - ESMA
+  - DAC8
