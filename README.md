@@ -1,3 +1,6 @@
+
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25097217.svg)](https://doi.org/10.5281/zenodo.25097217)
 # CryptoCzechia Research Study CC-RES-2026-01 (v2.0)
 
 **Efficiency of the Czech Cryptocurrency Market After MiCA: Supply Structure, Transaction Costs, and Tax Transparency**
