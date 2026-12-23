@@ -1,3 +1,9 @@
+> **Editorial correction · CC-RES-2026-02 · archived version 1.0, 16 December 2026**
+>
+> For the corrected figures and method, cite [version 2.0 of the five-country MiCA study](https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/). Finding 2 below counts register rows. It includes a record with an ambiguous end date and can count the same legal entity twice. The revision distinguishes entities from rows and compares the 10 and 22 December ESMA files. A host notification alone cannot establish that a firm served customers in that country.
+>
+> The [original text](https://github.com/molotroka123-cell/cryptoczechia-research-mica-2026/blob/414defb1a2f5b10f14fc817b8c8b964611117703/cc-res-2026-02/CC-RES-2026-02-paper-EN.md) follows unchanged.
+
 ## Key findings
 
 1. In ESMA's interim MiCA register, last updated 10 December 2026, Czechia has 12 home CASP records, Slovakia 7 and Bulgaria 6. Poland and Romania have none and are the only EU member states with no home CASP record. [R1]
