@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-title: "Efficiency of the Czech Cryptocurrency Market After MiCA: Supply Structure, Transaction Costs, and Tax Transparency (CC-RES-2026-01, Version 2.0)"
+title: "Transaction cost dataset for CC-RES-2026-01 (version 2.0)"
 message: "If you cite this empirical working paper, dataset, or TCO benchmark, please use the metadata below."
-type: report
+type: dataset
 version: "2.0"
 date-released: "2026-12-11"
 license: CC-BY-4.0
@@ -21,3 +21,14 @@ keywords:
   - CNB
   - ESMA
   - DAC8
+preferred-citation:
+  type: report
+  title: "Efficiency of the Czech Cryptocurrency Market After MiCA: Supply Structure, Transaction Costs, and Tax Transparency (CC-RES-2026-01, Version 2.0)"
+  authors:
+    - family-names: "Bunkovskyi"
+      given-names: "Kostiantyn"
+  year: 2026
+  institution:
+    name: "TRENDEDGE s.r.o. / CryptoCzechia Research Lab"
+  doi: "10.5281/zenodo.25097217"
+  url: "https://cryptoczechia.com/articles/cryptoczechia-research-01-empirical-analysis-czech-crypto-market-mica-2026/"
