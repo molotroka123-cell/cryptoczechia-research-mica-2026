@@ -1,14 +1,12 @@
 # Primary Sources & Verification Registry — CC-RES-2026-01 (Version 2.0)
 
-Every material factual, regulatory, tax, and tariff claim in `CC-RES-2026-01` (Version 2.0) is anchored to the primary sources listed below.
+**Correction, 23 December 2026.** This list accompanies the 11 December working paper. The [updated study and correction notice](https://cryptoczechia.com/articles/cryptoczechia-research-01-empirical-analysis-czech-crypto-market-mica-2026/) explain the register counts and the limits of the fee comparison. The paper did not document a source for its 7% crypto ATM fee per leg. Treat that figure as a modelling assumption.
 
 ## 1. EU & Czech Regulatory Authorities
-1. **Czech National Bank (ČNB)** — JERRS Register of Supervised Entities & MiCA Transition Disclosures (251 applications/notifications; 11 direct Czech CASPs by 1 July 2026):  
-   https://www.cnb.cz/cnb/jerrs  
-   https://www.cnb.cz/
+1. **Czech National Bank (ČNB)** — [Licensing announcement](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/) and [JERRS register](https://www.cnb.cz/cnb/jerrs). By 1 July 2026, ČNB had assessed 251 applications including notifications and granted 11 authorisations.
 2. **European Securities and Markets Authority (ESMA)** — Interim MiCA Register of CASPs:  
    https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica
-3. **CASP Tracker (CC BY 4.0 Attribution)** — Structured dataset compiled from ESMA MiCA interim registers (`lastDataUpdate: 2026-12-03`: 12 direct Czech CASPs + 190 EU-passported = 202 active):  
+3. **CASP Tracker (CC BY 4.0)** — The 3 December 2026 snapshot listed Czechia in 202 records. Of these, 190 were cross-border entries. The 12 domestic entries comprised 11 authorisations under Article 63 and one bank notification under Article 60 (Partners Banka). Registration alone does not establish active service to Czech customers.  
    https://casptracker.eu  
    https://github.com/CASP-Tracker/mica-register-data
 4. **EUR-Lex — Regulation (EU) 2023/1114 (MiCA)**:  
@@ -37,7 +35,9 @@ Every material factual, regulatory, tax, and tariff claim in `CC-RES-2026-01` (V
 13. **Eurostat** — EU & Czechia financial/digital statistics:  
     https://ec.europa.eu/eurostat
 
-## 4. Provider Fee Schedules (Snapshot: 10 December 2026)
+## 4. Model inputs for 10 December 2026
+
+The figures below are inputs used in the original comparison. Provider pages can change and do not independently verify historical prices or a particular customer’s execution costs.
 - **CoinShares Physical Bitcoin ETP (BITC / Xetra):** 0.15% TER — https://coinshares.com/
 - **21Shares Bitcoin Core ETP (CBTC / Xetra):** 0.10% promotional TER → 0.21% contractual TER — https://www.21shares.com/
 - **Fidelity Physical Bitcoin ETP (FBTC / Xetra):** 0.25% TER — https://www.fidelityinternational.com/
