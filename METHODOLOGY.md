@@ -1,5 +1,9 @@
 # Methodology — CC-RES-2026-01 (Version 2.0)
 
+**Correction · 23 December 2026.** The text below preserves the 11 December edition. For citations use the [revised paper and full correction note](https://cryptoczechia.com/articles/cryptoczechia-research-01-empirical-analysis-czech-crypto-market-mica-2026/). The 3 December snapshot counted 202 register entries listing Czechia. It did not establish which providers served Czech customers. The 12 domestic entries included 11 authorisations and one bank notification. The assumed 7% ATM fee lacks a documented source. The cost ratios are model outputs and cannot establish actual market price differences.
+
+---
+
 **Publication ID:** `CC-RES-2026-01` (Version 2.0)  
 **Publisher:** CryptoCzechia Research Lab / TRENDEDGE s.r.o., Prague  
 **Tariff Snapshot Date:** 10 December 2026  
